@@ -2,4 +2,4 @@
 
 Full-stack developer in Vienna, former tech lead at Bosch Engineering. I build software and explore what AI changes about how we build it.
 
-- ✍️ Writing at [faruk-valjevac.at](https://faruk-valjevac.at)
+- ✍️ Writing at [www.faruk-valjevac.at](https://www.faruk-valjevac.at)
