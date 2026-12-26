@@ -1,0 +1,1 @@
+<img src="./profile-card.svg" alt="faruk.ts as a code review: Faruk Valjevac, full-stack and AI engineer in Vienna, reviews code written by an AI agent. He asks for proof, the agent adds checks and his approval, and he approves the changes." />
